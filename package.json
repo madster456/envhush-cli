@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "bin": {
-    "envhush": "./index.js"
+    "envhush": "index.js"
   },
   "files": [
     "index.js",
@@ -33,7 +33,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/madster456/envhush-cli.git"
+   "url": "git+https://github.com/madster456/envhush-cli.git"
   },
   "homepage": "https://envhush.com",
   "bugs": {
