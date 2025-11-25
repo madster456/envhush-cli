@@ -1,0 +1,55 @@
+{
+  "name": "@envhush/cli",
+  "version": "1.0.0",
+  "description": "Securely share environment variables with encrypted, expiring links",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "envhush": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "crypto.js",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc index.ts --outDir . --target es2022 --moduleResolution node --allowSyntheticDefaultImports --esModuleInterop",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "env",
+    "environment",
+    "variables",
+    "secrets",
+    "security",
+    "encryption",
+    "cli",
+    "share",
+    "dotenv"
+  ],
+  "author": "EnvHush",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/envhush-cli.git"
+  },
+  "homepage": "https://envhush.com",
+  "bugs": {
+    "url": "https://github.com/yourusername/envhush-cli/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "open": "11.0.0",
+    "tweetnacl": "1.0.3",
+    "tweetnacl-util": "0.15.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}
+

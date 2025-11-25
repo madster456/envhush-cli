@@ -1,0 +1,10 @@
+*.ts
+!index.ts
+tsconfig.json
+node_modules
+.env*
+test/
+tests/
+*.test.js
+*.spec.js
+
