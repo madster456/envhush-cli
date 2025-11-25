@@ -1,6 +1,6 @@
 {
   "name": "@envhush/cli",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Securely share environment variables with encrypted, expiring links",
   "main": "index.js",
   "type": "module",
@@ -33,11 +33,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/envhush-cli.git"
+    "url": "https://github.com/madster456/envhush-cli.git"
   },
   "homepage": "https://envhush.com",
   "bugs": {
-    "url": "https://github.com/yourusername/envhush-cli/issues"
+    "url": "https://github.com/madster456/envhush-cli/issues"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -48,8 +48,8 @@
     "tweetnacl-util": "0.15.1"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "typescript": "^5"
+    "@types/node": "20",
+    "typescript": "5"
   }
 }
 
